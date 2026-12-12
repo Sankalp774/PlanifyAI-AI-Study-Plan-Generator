@@ -1,5 +1,7 @@
 # PlanifyAI — AI Study Plan Generator
 
+![PlanifyAI-AI-Study-Plan-Generator project poster](docs/artwork/project-poster.png)
+
 > **Created:** (2025-09-07)  
 > **Latest update:** (2026-07-22) — planify Python package (CLI + Gradio) with light mode + tests
 
